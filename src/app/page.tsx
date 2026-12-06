@@ -97,8 +97,8 @@ const links = [
   },
   {
     label: "Email",
-    value: "dreadfulstep@gmail.com",
-    href: "mailto:dreadfulstep@gmail.com",
+    value: "me@dylanm.me",
+    href: "mailto:me@dylanm.me",
   },
 ];
 
