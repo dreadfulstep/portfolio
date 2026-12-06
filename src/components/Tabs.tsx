@@ -9,6 +9,7 @@ type Project = {
   description: string;
   stack: string;
   href: string;
+  logo?: string;
 };
 
 type Subject = { name: string; grade?: string };
@@ -31,19 +32,29 @@ export function Tabs({
   const list = (items: Project[]) => (
     <ul className="space-y-5">
       {items.map((p) => (
-        <li key={p.name}>
-          <div className="flex items-baseline justify-between gap-4">
-            <Link
-              href={p.href}
-              target="_blank"
-              className="font-semibold underline decoration-line underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
-            >
-              {p.name} ↗
-            </Link>
-            <span className="text-dim">{p.year}</span>
+        <li key={p.name} className="flex gap-3">
+          {p.logo && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={p.logo}
+              alt=""
+              className="mt-0.5 size-9 shrink-0 rounded-lg border border-line object-contain"
+            />
+          )}
+          <div className="min-w-0 flex-1">
+            <div className="flex items-baseline justify-between gap-4">
+              <Link
+                href={p.href}
+                target="_blank"
+                className="font-semibold underline decoration-line underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+              >
+                {p.name} ↗
+              </Link>
+              <span className="text-dim">{p.year}</span>
+            </div>
+            <p className="text-dim">{p.description}</p>
+            {p.stack && <p className="text-[11px] text-dim/70">{p.stack}</p>}
           </div>
-          <p className="text-dim">{p.description}</p>
-          {p.stack && <p className="text-[11px] text-dim/70">{p.stack}</p>}
         </li>
       ))}
     </ul>

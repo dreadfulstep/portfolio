@@ -10,17 +10,19 @@ const projects = [
     name: "Wove",
     year: "2026",
     description:
-      "no-code Discord bot builder: wire triggers, actions and logic on a node canvas, test without sending a request, trace every run, and Wove hosts the bot.",
+      "no-code Discord bot builder on a visual node canvas, hosted for you.",
     stack: "Next.js · TypeScript · PostgreSQL",
     href: "https://usewove.com",
+    logo: "/logos/wove.svg",
   },
   {
     name: "hovr",
     year: "2026",
     description:
-      "cloud Discord Rich Presence: connect apps like Spotify, Steam and Roblox, write templated layouts, and your status stays in sync 24/7 with no PC or selfbot.",
+      "Discord status driven by your apps, like Spotify, Steam and Roblox. Runs 24/7 in the cloud.",
     stack: "Next.js · TypeScript · Node.js",
     href: "https://hovr.lol",
+    logo: "/logos/hovr.svg",
   },
   {
     name: "midia",
@@ -29,6 +31,7 @@ const projects = [
       "open-source DAW that runs in the browser and is controlled entirely by keyboard.",
     stack: "",
     href: "https://music.dreadfulsteps.dev/",
+    logo: "/logos/midia.png",
   },
 ];
 
@@ -125,6 +128,18 @@ const Page = () => (
       4 years in. Open to freelance work.
     </p>
 
+    <p className="mt-3 text-dim">
+      Currently working on{" "}
+      <Link
+        href="https://usewove.com"
+        target="_blank"
+        className="font-semibold text-fg underline decoration-line underline-offset-4 transition-colors hover:text-accent hover:decoration-accent"
+      >
+        usewove.com
+      </Link>
+      .
+    </p>
+
     <section className="mt-12">
       <Heading>stuff i know</Heading>
       <ul className="flex flex-wrap gap-x-5 gap-y-1">
@@ -149,7 +164,7 @@ const Page = () => (
 
     <Tabs projects={projects} freelance={freelance} education={education} />
 
-    <section className="mt-10">
+    <section className="mt-10 pb-10">
       <Heading>find me</Heading>
       <dl className="grid grid-cols-[4.5rem_1fr] gap-y-1">
         {links.map((l) => (
