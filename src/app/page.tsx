@@ -30,7 +30,7 @@ const projects = [
     description:
       "open-source DAW that runs in the browser and is controlled entirely by keyboard.",
     stack: "",
-    href: "https://music.dreadfulsteps.dev/",
+    href: "https://midia.dylanm.me/",
     logo: "/logos/midia.png",
   },
 ];
